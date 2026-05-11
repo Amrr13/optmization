@@ -1,0 +1,20 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Data & Models
+backend/data/
+backend/uploads/
+backend/models_saved/
+backend/automl.db
+dummy_test.jpg
+best_model.onnx
+
+# OS
+.DS_Store
+Thumbs.db
